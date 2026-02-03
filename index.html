@@ -52,7 +52,6 @@
 
         #noBtn { background-color: #ced4da; color: #495057; position: relative; }
 
-        /* The "More Important" Section */
         #importantMessage {
             display: none;
             opacity: 0;
@@ -101,7 +100,9 @@
                 memories with you. 
             </p>
             <p><strong>I'm so glad you said yes.</strong></p>
-            <p style="font-size: 0.9rem; color: #ff758f; margin-top: 20px;">Check your texts, I'm sending you the details for our date! 😉</p>
+            <p style="font-size: 0.9rem; color: #ff758f; margin-top: 20px;">
+                ILOVEYOUDOLL&lt;3
+            </p>
         </div>
     </div>
 
@@ -117,20 +118,16 @@
         }
 
         function showImportance() {
-            // Hide the first phase
             document.getElementById('askPhase').style.display = 'none';
             
-            // Show the important phase
             const finalMsg = document.getElementById('importantMessage');
             finalMsg.style.display = 'block';
             setTimeout(() => {
                 finalMsg.style.opacity = '1';
             }, 50);
 
-            // Change background slightly
             document.body.style.backgroundColor = "#ffb3c1";
 
-            // Trigger Confetti
             for(let i = 0; i < 100; i++) {
                 createConfetti();
             }
